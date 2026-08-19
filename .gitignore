@@ -1,0 +1,20 @@
+# Customer audit data — never commit
+# reports/README.md is tracked; everything else is not
+reports/*.csv
+reports/*.json
+reports/*.html
+reports/*.pdf
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# API keys and environment
+.env
+*.env
+
+# macOS
+.DS_Store

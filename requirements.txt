@@ -1,0 +1,4 @@
+aiohttp>=3.9.0
+defusedxml>=0.7.1
+# CC data fetched via HTTP Range on CDX shard blocks (cluster.idx lookup, no rate limits)
+# cdx-toolkit not required; URL Index Parquet requires AWS credentials
